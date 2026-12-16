@@ -5,7 +5,6 @@ const Home = () => {
   return (
     <div className="home-page">
       <Hero />
-
     </div>
   );
 };

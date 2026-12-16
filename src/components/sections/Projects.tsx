@@ -8,11 +8,16 @@ const Projects = () => {
   return (
     <section id="projects" className="projects">
       <div className="container">
-        <h2 className="projects__title">Projects</h2>
+        <div className="section-head">
+          <p className="section-head__label">02 — Projects</p>
+          <h2 className="section-head__title">Things I&apos;ve built</h2>
+          <p className="section-head__subtitle">
+            Selected projects across full-stack development, systems, and algorithms.
+          </p>
+        </div>
 
         {featuredProjects.length > 0 && (
           <>
-            <h3 className="projects__subtitle">Featured</h3>
             <div className="projects__grid projects__grid--featured">
               {featuredProjects.map((project) => (
                 <ProjectCard key={project.id} project={project} />

@@ -8,10 +8,46 @@ export interface SocialLink {
 
 export interface HeroSection {
   name: string;
+  eyebrow: string;
   tagline: string;
+  intro: string;
   bio: string[];
   profileImage?: string;
   socialLinks: SocialLink[];
+}
+
+export interface AboutFocus {
+  title: string;
+  description: string;
+}
+
+export interface QuickFact {
+  label: string;
+  value: string;
+}
+
+export interface AboutSection {
+  paragraphs: string[];
+  focuses: AboutFocus[];
+  quickFacts: QuickFact[];
+}
+
+export interface Book {
+  id: string;
+  title: string;
+  author: string;
+  category: string;
+  status: 'Reading' | 'Read';
+  note?: string;
+  link?: string;
+}
+
+export interface TravelPlace {
+  id: string;
+  place: string;
+  region: string;
+  year: string;
+  note: string;
 }
 
 export interface Link {

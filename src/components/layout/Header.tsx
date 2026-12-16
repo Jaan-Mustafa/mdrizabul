@@ -18,9 +18,10 @@ const Header = () => {
 
   const navItems = [
     { id: 'home', label: 'Home', path: '/' },
-    { id: 'experience', label: 'Experience', path: '/experience' },
+    { id: 'about', label: 'About', path: '/about' },
     { id: 'projects', label: 'Projects', path: '/projects' },
-    { id: 'blog', label: 'Blog', path: '/blog' },
+    { id: 'bookshelf', label: 'Bookshelf', path: '/bookshelf' },
+    { id: 'travel', label: 'Travel', path: '/travel' },
     { id: 'contact', label: 'Contact', path: '/contact' }
   ];
 
@@ -36,8 +37,16 @@ const Header = () => {
     <header className={`header ${isScrolled ? 'header--scrolled' : ''}`}>
       <div className="container">
         <div className="header__content">
-          <Link to="/" className="header__logo">
+          <Link
+            to="/"
+            className="header__logo"
+            onClick={() => {
+              handleNavClick();
+              window.scrollTo({ top: 0, behavior: 'smooth' });
+            }}
+          >
             <span className="header__name">Md Rizabul</span>
+            <span className="header__logo-dot" aria-hidden="true">.</span>
           </Link>
 
           <nav className={`header__nav ${isMobileMenuOpen ? 'header__nav--open' : ''}`}>

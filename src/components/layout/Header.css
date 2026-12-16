@@ -2,41 +2,43 @@
   position: sticky;
   top: 0;
   z-index: 100;
-  background-color: var(--color-background);
-  transition: box-shadow var(--transition-normal);
-}
-
-.header--scrolled {
-  box-shadow: var(--shadow-sm);
+  background-color: rgba(255, 255, 255, 0.94);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
 }
 
 .header__content {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding: var(--space-md) 0;
+  padding: 1.75rem 0;
 }
 
 .header__logo {
   text-decoration: none;
   color: var(--color-text-primary);
+  font-family: var(--font-sans);
   font-weight: var(--font-weight-bold);
-  font-size: var(--text-lg);
+  font-size: 1.5rem;
+  letter-spacing: -0.02em;
   transition: color var(--transition-normal);
+  display: inline-flex;
+  align-items: baseline;
 }
 
 .header__logo:hover {
-  color: var(--color-accent);
+  color: var(--color-text-primary);
   text-decoration: none;
 }
 
-.header__name {
-  letter-spacing: -0.01em;
+.header__logo-dot {
+  color: var(--color-accent);
 }
 
 .header__nav-list {
   display: flex;
-  gap: var(--space-md);
+  align-items: center;
+  gap: 1.75rem;
   list-style: none;
   margin: 0;
   padding: 0;
@@ -47,32 +49,23 @@
 }
 
 .header-nav-link {
-  color: var(--color-text-secondary);
+  color: var(--color-accent);
   text-decoration: none;
-  font-size: var(--text-sm);
-  font-weight: var(--font-weight-medium);
-  padding: var(--space-xs) 0;
-  position: relative;
-  transition: color var(--transition-normal);
+  font-family: var(--font-primary);
+  font-size: 1.05rem;
+  font-weight: var(--font-weight-normal);
+  padding: 0;
+  transition: opacity var(--transition-normal);
 }
 
 .header-nav-link:hover {
-  color: var(--color-text-primary);
+  opacity: 0.75;
   text-decoration: none;
 }
 
 .header__nav-link--active {
   color: var(--color-accent);
-}
-
-.header__nav-link--active::after {
-  content: '';
-  position: absolute;
-  bottom: 0;
-  left: 0;
-  right: 0;
-  height: 2px;
-  background-color: var(--color-accent);
+  font-weight: var(--font-weight-semibold);
 }
 
 .header__mobile-toggle {
@@ -123,7 +116,7 @@
 
   .header__nav {
     position: fixed;
-    top: 73px;
+    top: 65px;
     left: 0;
     right: 0;
     background-color: var(--color-background);
@@ -139,18 +132,20 @@
 
   .header__nav-list {
     flex-direction: column;
+    align-items: stretch;
     gap: 0;
     padding: var(--space-sm) var(--container-padding);
   }
 
   .header-nav-link {
     display: block;
-    padding: var(--space-sm) 0;
-    font-size: var(--text-md);
+    padding: 0.75rem 0;
+    font-size: 1.05rem;
+    border-bottom: 1px solid var(--color-border);
   }
 
-  .header__nav-link--active::after {
-    display: none;
+  .header__nav-item:last-child .header-nav-link {
+    border-bottom: none;
   }
 
   /* Hamburger animation */

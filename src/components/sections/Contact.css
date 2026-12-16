@@ -1,10 +1,7 @@
-.contact {
-  background-color: var(--color-card-bg);
-}
-
 .contact__title {
-  font-size: var(--text-xl);
-  font-weight: var(--font-weight-bold);
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 400;
   margin-bottom: var(--space-lg);
   color: var(--color-text-primary);
   text-align: center;
