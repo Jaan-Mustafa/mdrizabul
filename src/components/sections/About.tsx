@@ -1,4 +1,3 @@
-import { Link } from 'react-router-dom';
 import { aboutData } from '../../data/about';
 import './About.css';
 
@@ -27,10 +26,6 @@ const About = () => {
                 </div>
               ))}
             </dl>
-
-            <Link to="/experience" className="about__link">
-              View full experience →
-            </Link>
           </div>
 
           <div className="about__focus">

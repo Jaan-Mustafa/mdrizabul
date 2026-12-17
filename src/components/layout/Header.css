@@ -5,6 +5,7 @@
   background-color: rgba(255, 255, 255, 0.94);
   backdrop-filter: blur(8px);
   -webkit-backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--color-border);
 }
 
 .header__content {
@@ -29,10 +30,6 @@
 .header__logo:hover {
   color: var(--color-text-primary);
   text-decoration: none;
-}
-
-.header__logo-dot {
-  color: var(--color-accent);
 }
 
 .header__nav-list {

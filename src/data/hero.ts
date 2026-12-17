@@ -2,7 +2,6 @@ import type { HeroSection } from '../types';
 
 export const heroData: HeroSection = {
   name: 'MD Rizabul',
-  eyebrow: 'Software Developer · Bengaluru',
   tagline: 'I build software, solve hard problems, and keep learning.',
   intro:
     'Final-year B.Tech student at Delhi Technological University, currently interning as an SDE at Clear (ClearTax). I work across full-stack development, backend systems, and competitive programming.',
@@ -13,8 +12,9 @@ export const heroData: HeroSection = {
   ],
   profileImage: '/riz-photo.png',
   socialLinks: [
-    { platform: 'GitHub', url: 'https://github.com/JaanMustafa' },
+    { platform: 'GitHub', url: 'https://github.com/Jaan-Mustafa' },
     { platform: 'LinkedIn', url: 'https://www.linkedin.com/in/md-rizabul/' },
-    { platform: 'Twitter', url: 'https://x.com/Jaan_Mustafa_' }
+    { platform: 'Twitter', url: 'https://x.com/Jaan_Mustafa_' },
+    { platform: 'Instagram', url: 'https://www.instagram.com/rizabul_md/' }
   ]
 };

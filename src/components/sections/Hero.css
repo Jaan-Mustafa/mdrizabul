@@ -16,15 +16,6 @@
   max-width: 600px;
 }
 
-.hero__eyebrow {
-  font-family: var(--font-sans);
-  font-size: 0.75rem;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  color: var(--color-text-secondary);
-  margin-bottom: var(--space-sm);
-}
-
 .hero__name {
   font-family: var(--font-sans);
   font-size: clamp(2.25rem, 5vw, 3.5rem);

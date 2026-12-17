@@ -8,7 +8,6 @@ const Hero = () => {
       <div className="container">
         <div className="hero__content">
           <div className="hero__text">
-            <p className="hero__eyebrow">{heroData.eyebrow}</p>
             <h1 className="hero__name">{heroData.name}</h1>
             <p className="hero__tagline">{heroData.tagline}</p>
             <p className="hero__intro">{heroData.intro}</p>

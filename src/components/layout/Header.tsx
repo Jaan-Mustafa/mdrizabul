@@ -46,7 +46,6 @@ const Header = () => {
             }}
           >
             <span className="header__name">Md Rizabul</span>
-            <span className="header__logo-dot" aria-hidden="true">.</span>
           </Link>
 
           <nav className={`header__nav ${isMobileMenuOpen ? 'header__nav--open' : ''}`}>

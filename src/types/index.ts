@@ -8,7 +8,6 @@ export interface SocialLink {
 
 export interface HeroSection {
   name: string;
-  eyebrow: string;
   tagline: string;
   intro: string;
   bio: string[];
@@ -40,6 +39,15 @@ export interface Book {
   status: 'Reading' | 'Read';
   note?: string;
   link?: string;
+}
+
+export interface JourneyEntry {
+  id: string;
+  year: string;
+  period: string;
+  title: string;
+  subtitle?: string;
+  description: string[];
 }
 
 export interface TravelPlace {
@@ -98,6 +106,7 @@ export interface ContactInfo {
     github?: string;
     linkedin?: string;
     twitter?: string;
+    instagram?: string;
     youtube?: string;
   };
   location?: string;

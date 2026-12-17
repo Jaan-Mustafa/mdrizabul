@@ -75,6 +75,16 @@ const Contact = () => {
                   Twitter
                 </a>
               )}
+              {contactData.social.instagram && (
+                <a
+                  href={contactData.social.instagram}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="contact__social-link"
+                >
+                  Instagram
+                </a>
+              )}
               {contactData.social.youtube && (
                 <a
                   href={contactData.social.youtube}

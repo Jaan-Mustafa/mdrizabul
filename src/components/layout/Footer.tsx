@@ -16,9 +16,6 @@ const Footer = () => {
           </div>
 
           <div className="footer__links">
-            <Link to="/experience" className="footer__link">
-              Experience
-            </Link>
             <Link to="/blog" className="footer__link">
               Blog
             </Link>
