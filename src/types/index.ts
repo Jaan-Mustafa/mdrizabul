@@ -52,10 +52,15 @@ export interface JourneyEntry {
 
 export interface TravelPlace {
   id: string;
+  slug: string;
   place: string;
   region: string;
   year: string;
+  date?: string;
+  startDate?: string;
   note: string;
+  images?: string[];
+  story?: string[];
 }
 
 export interface Link {

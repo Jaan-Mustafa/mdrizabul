@@ -5,6 +5,7 @@ import AboutPage from './pages/AboutPage';
 import ProjectsPage from './pages/ProjectsPage';
 import BookshelfPage from './pages/BookshelfPage';
 import TravelPage from './pages/TravelPage';
+import TravelDetailPage from './pages/TravelDetailPage';
 import BlogPage from './pages/BlogPage';
 import ContactPage from './pages/ContactPage';
 import './App.css';
@@ -19,6 +20,7 @@ function App() {
           <Route path="/projects" element={<ProjectsPage />} />
           <Route path="/bookshelf" element={<BookshelfPage />} />
           <Route path="/travel" element={<TravelPage />} />
+          <Route path="/travel/:slug" element={<TravelDetailPage />} />
           <Route path="/blog" element={<BlogPage />} />
           <Route path="/contact" element={<ContactPage />} />
         </Routes>
